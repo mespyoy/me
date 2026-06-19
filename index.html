@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Memin — 一个专注于创意与技术的个人作品集" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Memin · 创意开发者</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Memin 首页">
+        <span class="nav__logo-mark">M</span>
+        <span class="nav__logo-text">Memin</span>
+      </a>
+      <nav class="nav__menu" aria-label="主导航">
+        <a href="#about" class="nav__link">关于</a>
+        <a href="#skills" class="nav__link">技能</a>
+        <a href="#projects" class="nav__link">作品</a>
+        <a href="#contact" class="nav__link">联系</a>
+      </nav>
+      <button class="nav__theme" id="themeToggle" aria-label="切换主题">
+        <svg viewBox="0 0 24 24" class="nav__theme-icon" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5" fill="currentColor" />
+          <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="12" y1="2.5" x2="12" y2="5" />
+            <line x1="12" y1="19" x2="12" y2="21.5" />
+            <line x1="2.5" y1="12" x2="5" y2="12" />
+            <line x1="19" y1="12" x2="21.5" y2="12" />
+            <line x1="5.2" y1="5.2" x2="7" y2="7" />
+            <line x1="17" y1="17" x2="18.8" y2="18.8" />
+            <line x1="5.2" y1="18.8" x2="7" y2="17" />
+            <line x1="17" y1="7" x2="18.8" y2="5.2" />
+          </g>
+        </svg>
+      </button>
+      <button class="nav__burger" id="burger" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+      <div class="hero__container">
+        <p class="hero__eyebrow">
+          <span class="dot"></span> 可接受新项目
+        </p>
+        <h1 class="hero__title">
+          你好，我是
+          <span class="hero__gradient" data-text="Memin">Memin</span><br />
+          用代码<br class="hero__br" />
+          <span class="hero__type" id="typeTarget"></span><span class="hero__caret" aria-hidden="true">|</span>
+        </h1>
+        <p class="hero__lead">
+          专注于构建优雅、可访问且性能出色的 Web 产品。<br />
+          将设计思维与工程实践融合，打造让人愉悦的数字体验。
+        </p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">
+            查看作品
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13.5 6.5 21 14l-7.5 7.5-1.4-1.4 4.6-4.6H3v-2h13.7l-4.6-4.6z"/></svg>
+          </a>
+          <a href="#contact" class="btn btn--ghost">联系我</a>
+        </div>
+        <dl class="hero__stats" aria-label="数据统计">
+          <div><dt>年经验</dt><dd data-count="6">0</dd></div>
+          <div><dt>完成项目</dt><dd data-count="42">0</dd></div>
+          <div><dt>开源 Star</dt><dd data-count="1280">0</dd></div>
+          <div><dt>咖啡杯数</dt><dd data-count="∞">∞</dd></div>
+        </dl>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="向下滚动">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section__head">
+        <span class="section__num">01 /</span>
+        <h2 class="section__title">关于我</h2>
+        <p class="section__sub">用代码讲故事，用设计传递温度。</p>
+      </div>
+      <div class="about__grid">
+        <div class="about__card about__card--lead reveal">
+          <h3>我相信好产品，是工程与审美的共同作品。</h3>
+          <p>
+            过去几年里，我在初创团队与开源社区之间穿梭，参与从 0 到 1 的产品搭建，
+            也贡献被世界各地开发者使用的工具库。我热爱把复杂的问题拆解为优雅的界面，
+            让用户在每一次点击与滚动中感受到克制与用心。
+          </p>
+        </div>
+        <div class="about__card reveal">
+          <h4>工作方式</h4>
+          <ul>
+            <li>以用户体验为第一性原理</li>
+            <li>像素级还原与交互细节</li>
+            <li>持续重构与性能优化</li>
+            <li>写可被自己 6 个月后理解的代码</li>
+          </ul>
+        </div>
+        <div class="about__card reveal">
+          <h4>关注领域</h4>
+          <ul>
+            <li>现代前端架构 / 组件系统</li>
+            <li>动画与微交互</li>
+            <li>设计系统与可访问性</li>
+            <li>开发者工具与 DX</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="section__head">
+        <span class="section__num">02 /</span>
+        <h2 class="section__title">技能栈</h2>
+        <p class="section__sub">工具服务于目标，选择服务于问题。</p>
+      </div>
+      <div class="skills__grid" id="skillsGrid">
+        <article class="skill reveal">
+          <header><span class="skill__icon">◆</span><h3>前端</h3></header>
+          <ul><li>HTML5 / CSS3 / 现代 Sass</li><li>TypeScript / JavaScript ES2024</li><li>React · Vue · Svelte</li><li>Vite · Webpack · Turbopack</li></ul>
+        </article>
+        <article class="skill reveal">
+          <header><span class="skill__icon">▲</span><h3>视觉与动效</h3></header>
+          <ul><li>Figma · 设计系统</li><li>Framer Motion · GSAP</li><li>Three.js · WebGL 基础</li><li>响应式与无障碍</li></ul>
+        </article>
+        <article class="skill reveal">
+          <header><span class="skill__icon">●</span><h3>后端与工程</h3></header>
+          <ul><li>Node.js · Bun · Deno</li><li>PostgreSQL · Redis</li><li>Docker · CI/CD</li><li>边缘函数 / Serverless</li></ul>
+        </article>
+        <article class="skill reveal">
+          <header><span class="skill__icon">✦</span><h3>协作与方法</h3></header>
+          <ul><li>敏捷 / Scrum 轻量流程</li><li>代码评审与技术写作</li><li>Git 工作流</li><li>文档优先的产品思考</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section__head">
+        <span class="section__num">03 /</span>
+        <h2 class="section__title">精选作品</h2>
+        <p class="section__sub">每一个项目都是一次探索。</p>
+      </div>
+      <div class="projects__grid">
+        <article class="project reveal">
+          <div class="project__media" style="--hue:210;">
+            <div class="project__media-inner">
+              <div class="project__mock">
+                <div class="project__mock-bar"><span></span><span></span><span></span></div>
+                <div class="project__mock-body">
+                  <div class="project__mock-line w-60"></div>
+                  <div class="project__mock-line w-40"></div>
+                  <div class="project__mock-line w-80"></div>
+                  <div class="project__mock-line w-50"></div>
+                  <div class="project__mock-grid">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project__body">
+            <span class="project__tag">Web App · 2025</span>
+            <h3>Lumen Console</h3>
+            <p>为 SaaS 团队打造的可视化管理后台，内置可扩展的图表与仪表盘组件。</p>
+            <div class="project__stack">
+              <span>React</span><span>TypeScript</span><span>D3</span><span>Tailwind</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media" style="--hue:280;">
+            <div class="project__media-inner">
+              <div class="project__mock project__mock--dark">
+                <div class="project__mock-bar"><span></span><span></span><span></span></div>
+                <div class="project__mock-body">
+                  <div class="project__mock-line w-30"></div>
+                  <div class="project__mock-line w-70"></div>
+                  <div class="project__mock-grid">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="project__mock-line w-55"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project__body">
+            <span class="project__tag">开源工具 · 2024</span>
+            <h3>Flux UI</h3>
+            <p>一个面向现代浏览器的动画组件库，强调可预测的状态过渡与无障碍体验。</p>
+            <div class="project__stack">
+              <span>TypeScript</span><span>GSAP</span><span>Vite</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media" style="--hue:160;">
+            <div class="project__media-inner">
+              <div class="project__mock">
+                <div class="project__mock-bar"><span></span><span></span><span></span></div>
+                <div class="project__mock-body">
+                  <div class="project__mock-line w-40"></div>
+                  <div class="project__mock-line w-60"></div>
+                  <div class="project__mock-line w-30"></div>
+                  <div class="project__mock-grid">
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project__body">
+            <span class="project__tag">品牌网站 · 2024</span>
+            <h3>Orbit Studio</h3>
+            <p>独立设计工作室的品牌站点，结合 WebGL 与滚动驱动，呈现未来感的品牌叙事。</p>
+            <div class="project__stack">
+              <span>Astro</span><span>Three.js</span><span>GSAP</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media" style="--hue:30;">
+            <div class="project__media-inner">
+              <div class="project__mock project__mock--dark">
+                <div class="project__mock-bar"><span></span><span></span><span></span></div>
+                <div class="project__mock-body">
+                  <div class="project__mock-line w-50"></div>
+                  <div class="project__mock-grid">
+                    <span></span><span></span>
+                  </div>
+                  <div class="project__mock-line w-70"></div>
+                  <div class="project__mock-line w-45"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project__body">
+            <span class="project__tag">移动端 · 2023</span>
+            <h3>Tide Notes</h3>
+            <p>极简笔记应用，专注于写作的心流体验与跨端同步。</p>
+            <div class="project__stack">
+              <span>React Native</span><span>SQLite</span><span>CRDT</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact__inner reveal">
+        <p class="section__num">04 /</p>
+        <h2 class="contact__title">
+          有一个想法？<br />
+          <span class="hero__gradient">让我们一起把它做出来。</span>
+        </h2>
+        <p class="contact__lead">无论是完整的产品构思，还是一个悬而未决的小问题，都欢迎来信。</p>
+        <a class="btn btn--primary btn--lg" href="mailto:hello@memin.dev">
+          hello@memin.dev
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13.5 6.5 21 14l-7.5 7.5-1.4-1.4 4.6-4.6H3v-2h13.7l-4.6-4.6z"/></svg>
+        </a>
+        <div class="contact__socials" aria-label="社交链接">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" aria-label="X / Twitter">X</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" aria-label="Dribbble">Dribbble</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>© <span id="year"></span> Memin. 用心对待每一行代码。</p>
+      <button class="footer__top" id="backTop" aria-label="回到顶部">↑ 顶部</button>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
