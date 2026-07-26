@@ -1,0 +1,24 @@
+{
+  "name": "me",
+  "version": "1.0.0",
+  "description": "一个现代化的个人主页项目",
+  "main": "src/index.html",
+  "scripts": {
+    "dev": "npx serve src",
+    "build": "mkdir -p dist && cp -r src/* dist/",
+    "lint": "npx eslint src/js/",
+    "lint:css": "npx stylelint src/css/"
+  },
+  "keywords": [
+    "personal",
+    "portfolio",
+    "website"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "stylelint": "^16.2.1",
+    "serve": "^14.2.1"
+  }
+}
